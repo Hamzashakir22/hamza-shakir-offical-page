@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Ballet:opsz@16..72&family=Monsieur+La+Doulaise&display=swap');
+@import "tailwindcss";
+
+body {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+  font-family: poppins;
+}
+
+li {
+  position: relative;
+  list-style: none;
+  padding-bottom: 1px;
+  cursor: pointer;
+}
+
+li::before {
+  content: "";
+  position: absolute;
+  bottom: -3px;
+  left: 0;
+  height: 3px;
+  width: 100%;
+  transition: 0.3s;
+  border-radius: 25px;
+  transform: scaleX(0);
+  background-color: cornflowerblue;
+}
+
+li:hover::before {
+  transform: scaleX(1);
+}
+
+button {
+  margin: 20px;
+  padding: 5px;
+  border: none;
+  border-radius: 5px;
+  background-color: cornflowerblue;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: white;
+  color: cornflowerblue;
+  transition: 0.3s;
+}
+
+button:active {
+  transform: scale(1.1);
+}
